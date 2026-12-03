@@ -3,7 +3,7 @@
 # Final Project
 # 12/10
 # 
-# Description: Utils File for Final Nutrition and Grocery Costs Project
+# Description: Utils File for Final Nutrition and Grocery Cost Project
 
 import pandas as pd
 import matplotlib.pyplot as plt
