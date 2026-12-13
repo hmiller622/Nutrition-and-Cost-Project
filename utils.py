@@ -7,7 +7,6 @@
 
 import pandas as pd
 import matplotlib.pyplot as plt
-import numpy as np
 import scipy.stats as stats
 
 # df = pd.read_csv("grocery_costs_and_macros_raw.csv", header=0, index_col=0)
@@ -155,7 +154,7 @@ def make_knn(X_train, X_test, y_train, y_test, k):
     y = df["Protein (g)"]
     return x, y'''
 
-def run_regression(x, y, attr):
+def run_regression(x, y, xlabel, ylabel):
     from sklearn.linear_model import LinearRegression
     lin_reg = LinearRegression()
     lin_reg.fit(x, y)
@@ -171,7 +170,7 @@ def run_regression(x, y, attr):
 
     x_ = x.iloc[:,0]
     plt.scatter(x_, y)
-    plt.xlabel(attr)
-    plt.ylabel("Protein (g)")
+    plt.xlabel(xlabel)
+    plt.ylabel(ylabel)
     plt.plot([x_.min(), x_.max()], [m*x_.min()+b, m*x_.max()+b], lw=4, c="red")
     plt.show()
